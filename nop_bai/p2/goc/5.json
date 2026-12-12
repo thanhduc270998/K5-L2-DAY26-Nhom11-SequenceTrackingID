@@ -1,0 +1,3622 @@
+[
+  {
+    "version": 0,
+    "tags": [],
+    "shapes": [
+      {
+        "type": "cuboid",
+        "occluded": false,
+        "z_order": 0,
+        "rotation": 0.0,
+        "points": [
+          15.92211699987512,
+          6.052403064738956,
+          -1.1339449530816614,
+          0.0,
+          0.0,
+          0.0,
+          3.67,
+          1.75,
+          1.48,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group": 0,
+        "source": "manual",
+        "frame": 12,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "có"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": "1"
+          }
+        ],
+        "score": 1.0,
+        "elements": [],
+        "label": "Car"
+      },
+      {
+        "type": "cuboid",
+        "occluded": false,
+        "z_order": 0,
+        "rotation": 0.0,
+        "points": [
+          16.14496270511228,
+          -5.1783805502046505,
+          -0.7688447427521204,
+          0.0,
+          0.0,
+          -0.013647407354310259,
+          0.86,
+          0.68,
+          1.82,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "group": 0,
+        "source": "manual",
+        "frame": 12,
+        "attributes": [
+          {
+            "name": "occlusion",
+            "value": "0"
+          },
+          {
+            "name": "truncated",
+            "value": "có"
+          },
+          {
+            "name": "uncertain",
+            "value": "không"
+          },
+          {
+            "name": "gid",
+            "value": "8"
+          }
+        ],
+        "score": 1.0,
+        "elements": [],
+        "label": "Pedestrian"
+      }
+    ],
+    "tracks": [
+      {
+        "label": "Car",
+        "frame": 12,
+        "group": 0,
+        "source": "manual",
+        "attributes": [
+          {
+            "name": "gid",
+            "value": "2"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              23.974919144601632,
+              6.088520537271861,
+              -0.8364705886255032,
+              0.0,
+              0.0,
+              -3.053708836825592,
+              3.85,
+              1.9,
+              1.68,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 12,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              23.751262084109307,
+              6.000004676861945,
+              -0.9943789018356081,
+              0.0,
+              0.0,
+              -3.120818153794909,
+              3.85,
+              1.9,
+              1.68,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 13,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              23.766253634269532,
+              6.000076608053036,
+              -0.8768117725784549,
+              0.0,
+              0.0,
+              -3.120818153794909,
+              3.85,
+              1.9,
+              1.68,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 14,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              23.42147774651997,
+              6.246514298437852,
+              -0.16361914122577026,
+              0.0,
+              0.0,
+              -3.120818153794909,
+              3.85,
+              1.9,
+              1.68,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 15,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              23.339441598910525,
+              6.4805837915886375,
+              0.34300387420348893,
+              0.0,
+              0.0,
+              -3.0752915472399964,
+              3.85,
+              1.9,
+              1.68,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 16,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              23.28824753678941,
+              6.623416402849509,
+              0.6023485434096321,
+              0.0,
+              0.0,
+              -3.0752915472399964,
+              3.85,
+              1.9,
+              1.68,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 17,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": true,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              23.28824753678941,
+              6.623416402849509,
+              0.6023485434096321,
+              0.0,
+              0.0,
+              -3.0752915472399964,
+              3.85,
+              1.9,
+              1.68,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 18,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          }
+        ],
+        "elements": []
+      },
+      {
+        "label": "Truck",
+        "frame": 12,
+        "group": 0,
+        "source": "manual",
+        "attributes": [
+          {
+            "name": "gid",
+            "value": "3"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              36.907934239711636,
+              0.2652068781083652,
+              -0.5027063761816015,
+              0.0,
+              0.044437130653447336,
+              0.0,
+              8.3,
+              2.66,
+              2.73,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 12,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              37.863429213851134,
+              0.1805153493211774,
+              -0.4534930723842021,
+              0.0,
+              0.0,
+              -0.029881381541891613,
+              8.3,
+              2.66,
+              2.73,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 13,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              38.80786490082038,
+              0.19174902813124725,
+              -0.2610455123820412,
+              0.0,
+              0.0,
+              -0.04115766198409724,
+              8.3,
+              2.66,
+              2.73,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 14,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              39.488301974733524,
+              0.37398441573624974,
+              0.3965465928977845,
+              0.0,
+              0.0,
+              -0.04115766198409724,
+              8.3,
+              2.66,
+              2.73,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 15,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              40.35848334995832,
+              0.487921813615398,
+              0.9294517726647615,
+              0.0,
+              0.0,
+              -0.04115766198409724,
+              8.3,
+              2.66,
+              2.73,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 16,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              40.95284632496899,
+              0.4804440693091074,
+              1.180468075800412,
+              0.0,
+              0.0,
+              -0.058260789339379865,
+              8.3,
+              2.66,
+              2.73,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 17,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": true,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              40.95284632496899,
+              0.4804440693091074,
+              1.180468075800412,
+              0.0,
+              0.0,
+              -0.058260789339379865,
+              8.3,
+              2.66,
+              2.73,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 18,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          }
+        ],
+        "elements": []
+      },
+      {
+        "label": "Van",
+        "frame": 12,
+        "group": 0,
+        "source": "manual",
+        "attributes": [
+          {
+            "name": "gid",
+            "value": "4"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              30.377951067975964,
+              3.4354280282136833,
+              -0.7469141532687045,
+              0.0,
+              0.0,
+              3.1388432518106937,
+              4.62,
+              2.09,
+              2.06,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 12,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              29.38236399064129,
+              3.507008832362308,
+              -0.7897134341698007,
+              -0.00031533881293616014,
+              0.03849465534823625,
+              -3.1333990574744774,
+              4.62,
+              2.09,
+              2.06,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 13,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              28.378956462223417,
+              3.559250623454657,
+              -0.5859971440483125,
+              -0.00031533881293616014,
+              0.03849465534823625,
+              -3.1333990574744774,
+              4.62,
+              2.09,
+              2.06,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 14,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              27.329861115030102,
+              3.6907043086498,
+              0.011116250537191341,
+              -0.00031533881293616014,
+              0.03849465534823625,
+              -3.1333990574744774,
+              4.62,
+              2.09,
+              2.06,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 15,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              26.197115636422353,
+              3.9101594939210655,
+              0.5509008008139882,
+              -0.00031533881293616047,
+              0.03849465534823627,
+              -3.118923965598398,
+              4.62,
+              2.09,
+              2.06,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 16,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              25.04942646865739,
+              3.951850976789794,
+              0.9042409860541971,
+              -0.0004093774974124208,
+              0.023549047701440406,
+              3.1353051021228207,
+              4.62,
+              2.09,
+              2.06,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 17,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": true,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              25.04942646865739,
+              3.951850976789794,
+              0.9042409860541971,
+              -0.0004093774974124208,
+              0.023549047701440406,
+              3.1353051021228207,
+              4.62,
+              2.09,
+              2.06,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 18,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          }
+        ],
+        "elements": []
+      },
+      {
+        "label": "Cyclist",
+        "frame": 12,
+        "group": 0,
+        "source": "manual",
+        "attributes": [
+          {
+            "name": "gid",
+            "value": "5"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              17.21264651856011,
+              3.9814652384570888,
+              -0.9000738195466013,
+              0.0,
+              0.0,
+              -2.9637004884274183,
+              2.05,
+              0.74,
+              1.78,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 12,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "có"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              16.194507938517372,
+              3.882553150045548,
+              -0.9605419883867278,
+              0.0,
+              0.0,
+              -3.040352529833903,
+              2.05,
+              0.74,
+              1.78,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 13,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "có"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": true,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              16.194507938517372,
+              3.882553150045548,
+              -0.9605419883867278,
+              0.0,
+              0.0,
+              -3.040352529833903,
+              2.05,
+              0.74,
+              1.78,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 14,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "có"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          }
+        ],
+        "elements": []
+      },
+      {
+        "label": "Pedestrian",
+        "frame": 12,
+        "group": 0,
+        "source": "manual",
+        "attributes": [
+          {
+            "name": "gid",
+            "value": "6"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              23.91268375792289,
+              8.633359799481813,
+              -0.841077086270232,
+              0.0,
+              0.0,
+              0.04453075740446345,
+              0.64,
+              0.6,
+              1.84,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 12,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              24.218637745768568,
+              8.580165567461874,
+              -0.7660090174394735,
+              0.0,
+              0.0,
+              0.0,
+              0.64,
+              0.6,
+              1.84,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 13,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              24.416358506132298,
+              8.625158461003476,
+              -0.6647116226181703,
+              0.0,
+              0.0,
+              0.0,
+              0.64,
+              0.6,
+              1.84,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 14,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              24.40512753517997,
+              8.833173850029338,
+              0.05127731642835209,
+              0.0,
+              0.0,
+              0.0,
+              0.64,
+              0.6,
+              1.84,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 15,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              24.61420562872329,
+              9.004202344200095,
+              0.4934708927138878,
+              0.0,
+              0.0,
+              0.0,
+              0.64,
+              0.6,
+              1.84,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 16,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              24.72954752293059,
+              9.195528948202064,
+              0.8007327018263086,
+              0.0,
+              0.0,
+              0.0,
+              0.64,
+              0.6,
+              1.84,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 17,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": true,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              24.72954752293059,
+              9.195528948202064,
+              0.8007327018263086,
+              0.0,
+              0.0,
+              0.0,
+              0.64,
+              0.6,
+              1.84,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 18,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          }
+        ],
+        "elements": []
+      },
+      {
+        "label": "Pedestrian",
+        "frame": 12,
+        "group": 0,
+        "source": "manual",
+        "attributes": [
+          {
+            "name": "gid",
+            "value": "7"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              23.874997939022172,
+              8.025414311016082,
+              -0.8447301765764939,
+              0.0,
+              0.0,
+              0.06780105007436793,
+              0.62,
+              0.58,
+              1.77,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 12,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              24.258919042355803,
+              8.011817828177342,
+              -0.992101171600249,
+              0.0,
+              0.0,
+              0.009858506878945131,
+              0.62,
+              0.58,
+              1.77,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 13,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              24.517262789893735,
+              8.04216443771998,
+              -0.7404019520272849,
+              0.0,
+              0.0,
+              0.0,
+              0.62,
+              0.58,
+              1.77,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 14,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              24.549606377177355,
+              8.336393103336745,
+              -0.03611762855741274,
+              0.0,
+              0.0,
+              0.0,
+              0.62,
+              0.58,
+              1.77,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 15,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              24.607519216458314,
+              8.483884954166363,
+              0.34494371170774163,
+              0.0,
+              0.0,
+              0.0,
+              0.62,
+              0.58,
+              1.77,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 16,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              24.740607886514788,
+              8.660592228749884,
+              0.8300640477170106,
+              0.0,
+              0.0,
+              0.0,
+              0.62,
+              0.58,
+              1.77,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 17,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": true,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              24.740607886514788,
+              8.660592228749884,
+              0.8300640477170106,
+              0.0,
+              0.0,
+              0.0,
+              0.62,
+              0.58,
+              1.77,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 18,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          }
+        ],
+        "elements": []
+      },
+      {
+        "label": "Pedestrian",
+        "frame": 12,
+        "group": 0,
+        "source": "manual",
+        "attributes": [
+          {
+            "name": "gid",
+            "value": "13"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              22.839539397382424,
+              -9.080148401864912,
+              -0.8877258972118984,
+              0.0,
+              0.0,
+              0.0,
+              0.76,
+              0.69,
+              1.88,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 12,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              23.19517584581891,
+              -9.125194063496975,
+              -0.8264123038367237,
+              0.0,
+              0.0,
+              0.0,
+              0.76,
+              0.69,
+              1.88,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 13,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              23.397742667237672,
+              -9.045112958468223,
+              -0.7045407670225927,
+              0.0,
+              0.0,
+              0.0,
+              0.76,
+              0.69,
+              1.88,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 14,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              23.432383768048986,
+              -8.745836439368341,
+              -0.010303272543609077,
+              0.0,
+              0.0,
+              0.0,
+              0.76,
+              0.69,
+              1.88,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 15,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "có"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": true,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              23.432383768048986,
+              -8.745836439368341,
+              -0.010303272543609077,
+              0.0,
+              0.0,
+              0.0,
+              0.76,
+              0.69,
+              1.88,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 16,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "có"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          }
+        ],
+        "elements": []
+      },
+      {
+        "label": "Pedestrian",
+        "frame": 12,
+        "group": 0,
+        "source": "manual",
+        "attributes": [
+          {
+            "name": "gid",
+            "value": "14"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              32.135807263904795,
+              -3.8059832767693527,
+              -1.0093382833646678,
+              0.0,
+              0.0,
+              -3.0809136414844946,
+              0.82,
+              0.75,
+              1.8,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 12,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              31.641368289640383,
+              -3.6802786680574466,
+              -0.904685859415025,
+              0.0,
+              0.0,
+              3.012689227896642,
+              0.82,
+              0.75,
+              1.8,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 13,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              31.375569283321397,
+              -3.6934581671913427,
+              -0.7776636390746977,
+              0.0,
+              0.0,
+              3.012689227896642,
+              0.82,
+              0.75,
+              1.8,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 14,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              30.83114624404228,
+              -3.5139378915817616,
+              -0.09084811944187166,
+              0.0,
+              0.0,
+              3.012689227896642,
+              0.82,
+              0.75,
+              1.8,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 15,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              30.353624651234373,
+              -3.3099168316644016,
+              0.4468790721425656,
+              0.0,
+              0.0,
+              3.118408361666154,
+              0.82,
+              0.75,
+              1.8,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 16,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              29.878555858493193,
+              -3.2082674904494732,
+              0.7504840025930696,
+              0.0,
+              0.0,
+              3.118408361666154,
+              0.82,
+              0.75,
+              1.8,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 17,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": true,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              29.878555858493193,
+              -3.2082674904494732,
+              0.7504840025930696,
+              0.0,
+              0.0,
+              3.118408361666154,
+              0.82,
+              0.75,
+              1.8,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 18,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          }
+        ],
+        "elements": []
+      },
+      {
+        "label": "Pedestrian",
+        "frame": 12,
+        "group": 0,
+        "source": "manual",
+        "attributes": [
+          {
+            "name": "gid",
+            "value": "15"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              32.28327240615499,
+              -4.525846093799943,
+              -1.0066178682261926,
+              0.0,
+              0.0,
+              -2.9921787545020644,
+              0.76,
+              0.7,
+              1.78,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 12,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              32.074212522570804,
+              -4.5385798241168605,
+              -0.9810830568687702,
+              0.0,
+              0.0,
+              3.120732521877659,
+              0.76,
+              0.7,
+              1.78,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 13,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              31.71939807919615,
+              -4.47124518908206,
+              -0.7428756959439023,
+              0.0,
+              0.0,
+              3.120732521877659,
+              0.76,
+              0.7,
+              1.78,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 14,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              31.114889716473893,
+              -4.269561353764793,
+              0.06928861711834611,
+              0.0,
+              0.0,
+              3.0685939851993913,
+              0.76,
+              0.7,
+              1.78,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 15,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              30.60603299345189,
+              -4.043100760456325,
+              0.42237487063245616,
+              0.0,
+              0.0,
+              3.0835010964493965,
+              0.76,
+              0.7,
+              1.78,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 16,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              30.232061597844325,
+              -3.98030562951966,
+              0.7523374574684686,
+              0.0,
+              0.0,
+              3.118408361666154,
+              0.76,
+              0.7,
+              1.78,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 17,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": true,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              30.232061597844325,
+              -3.98030562951966,
+              0.7523374574684686,
+              0.0,
+              0.0,
+              3.118408361666154,
+              0.76,
+              0.7,
+              1.78,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 18,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          }
+        ],
+        "elements": []
+      },
+      {
+        "label": "Pedestrian",
+        "frame": 12,
+        "group": 0,
+        "source": "manual",
+        "attributes": [
+          {
+            "name": "gid",
+            "value": "16"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              32.29965728301668,
+              -5.267752537128301,
+              -0.9490392717240296,
+              0.0,
+              0.0,
+              -3.0661994202025045,
+              0.84,
+              0.72,
+              1.82,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 12,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              31.919052365704513,
+              -5.2324718974202575,
+              -0.9250337036459647,
+              0.0,
+              0.0,
+              3.064803742786653,
+              0.84,
+              0.72,
+              1.82,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 13,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              31.645361851438743,
+              -5.1795166543923665,
+              -0.7596824397379612,
+              0.0,
+              0.0,
+              3.120732521877659,
+              0.84,
+              0.72,
+              1.82,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 14,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              31.103160003299045,
+              -4.942104982701644,
+              -0.024011578682433865,
+              0.0,
+              0.0,
+              -3.0794960167833842,
+              0.84,
+              0.72,
+              1.82,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 15,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              30.59445174310622,
+              -4.818624218576229,
+              0.42364599683988613,
+              0.0,
+              0.0,
+              3.012689227896642,
+              0.84,
+              0.72,
+              1.82,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 16,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              30.16221783812973,
+              -4.681080226199806,
+              0.7753176765523929,
+              0.0,
+              0.0,
+              3.118408361666154,
+              0.84,
+              0.72,
+              1.82,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 17,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": true,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              30.16221783812973,
+              -4.681080226199806,
+              0.7753176765523929,
+              0.0,
+              0.0,
+              3.118408361666154,
+              0.84,
+              0.72,
+              1.82,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 18,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          }
+        ],
+        "elements": []
+      },
+      {
+        "label": "Car",
+        "frame": 12,
+        "group": 0,
+        "source": "manual",
+        "attributes": [
+          {
+            "name": "gid",
+            "value": "17"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              31.701384756347625,
+              6.338426514467914,
+              -1.2019849295338694,
+              0.0,
+              0.0,
+              3.1185247672330902,
+              3.15,
+              1.86,
+              1.38,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 12,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              31.82285308920641,
+              6.321469769163732,
+              -1.188546375570823,
+              0.0,
+              0.0,
+              -3.1353778910686736,
+              3.15,
+              1.86,
+              1.38,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 13,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              31.51995500280562,
+              6.350576902183199,
+              -1.1309047450893055,
+              -0.00014518275966318405,
+              0.023356401597812944,
+              -3.13537619551817,
+              3.15,
+              1.86,
+              1.38,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 14,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "1"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              31.405990728811574,
+              6.7327821710839135,
+              -0.25684491676669996,
+              -0.00014518275966318405,
+              0.023356401597812944,
+              -3.13537619551817,
+              3.15,
+              1.86,
+              1.38,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 15,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "2"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": true,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              31.355503280481386,
+              6.792728450387228,
+              -0.053887755576149804,
+              -0.00012444236542558633,
+              0.02001977279812538,
+              -3.13675615030374,
+              3.15,
+              1.86,
+              1.38,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 16,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "2"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": true,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              31.3050158321512,
+              6.852674729690544,
+              0.14906940561440035,
+              -0.0001037019711879886,
+              0.016683143998437816,
+              -3.1381361050893104,
+              3.15,
+              1.86,
+              1.38,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 17,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "2"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": true,
+            "outside": true,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              31.3050158321512,
+              6.852674729690544,
+              0.14906940561440035,
+              -0.0001037019711879886,
+              0.016683143998437816,
+              -3.1381361050893104,
+              3.15,
+              1.86,
+              1.38,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 18,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "2"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          }
+        ],
+        "elements": []
+      },
+      {
+        "label": "Pedestrian",
+        "frame": 13,
+        "group": 0,
+        "source": "manual",
+        "attributes": [
+          {
+            "name": "gid",
+            "value": "18"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              50.82134120242568,
+              -6.222062889174419,
+              -0.7171549555908385,
+              0.0,
+              0.0,
+              3.110465361827502,
+              0.71,
+              0.73,
+              2.07,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 13,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              50.5819555981189,
+              -6.176777583832558,
+              -0.4495201945191567,
+              0.0,
+              0.0,
+              3.110465361827502,
+              0.71,
+              0.73,
+              2.07,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 14,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              50.131229601158545,
+              -5.912811004028406,
+              0.16522595323809042,
+              0.0,
+              0.0,
+              3.110465361827502,
+              0.71,
+              0.73,
+              2.07,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 15,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              49.68070102948121,
+              -5.694518684302655,
+              0.7330429917524133,
+              0.0,
+              0.0,
+              3.110465361827502,
+              0.71,
+              0.73,
+              2.07,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 16,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              49.31679074476273,
+              -5.567350505027963,
+              0.7477080553890922,
+              0.0,
+              0.0,
+              3.110465361827502,
+              0.71,
+              0.73,
+              2.07,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 17,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": true,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              49.31679074476273,
+              -5.567350505027963,
+              0.7477080553890922,
+              0.0,
+              0.0,
+              3.110465361827502,
+              0.71,
+              0.73,
+              2.07,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 18,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          }
+        ],
+        "elements": []
+      },
+      {
+        "label": "Pedestrian",
+        "frame": 13,
+        "group": 0,
+        "source": "manual",
+        "attributes": [
+          {
+            "name": "gid",
+            "value": "19"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              50.84763881472565,
+              -7.143108455882283,
+              -0.7762653334623366,
+              0.0,
+              0.0,
+              3.110465361827502,
+              0.71,
+              0.73,
+              2.12,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 13,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              50.720089963518625,
+              -7.047522511755601,
+              -0.41291631006244733,
+              0.0,
+              0.0,
+              3.110465361827502,
+              0.71,
+              0.73,
+              2.12,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 14,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              50.21363042364069,
+              -6.801657515473594,
+              0.1732590377677743,
+              0.0,
+              0.0,
+              3.110465361827502,
+              0.71,
+              0.73,
+              2.12,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 15,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              49.8387947776812,
+              -6.573030493181179,
+              0.7535373292964138,
+              0.0,
+              0.0,
+              3.110465361827502,
+              0.71,
+              0.73,
+              2.12,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 16,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": false,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              49.50324437968624,
+              -6.427727651392684,
+              0.7837860327952355,
+              0.0,
+              0.0,
+              -3.1288980156217225,
+              0.71,
+              0.73,
+              2.12,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 17,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          },
+          {
+            "type": "cuboid",
+            "occluded": false,
+            "outside": true,
+            "z_order": 0,
+            "rotation": 0.0,
+            "points": [
+              49.50324437968624,
+              -6.427727651392684,
+              0.7837860327952355,
+              0.0,
+              0.0,
+              -3.1288980156217225,
+              0.71,
+              0.73,
+              2.12,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "frame": 18,
+            "attributes": [
+              {
+                "name": "occlusion",
+                "value": "0"
+              },
+              {
+                "name": "truncated",
+                "value": "không"
+              },
+              {
+                "name": "uncertain",
+                "value": "không"
+              }
+            ]
+          }
+        ],
+        "elements": []
+      }
+    ],
+    "intervals": []
+  }
+]
