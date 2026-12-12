@@ -2,8 +2,8 @@
 
 ## 1. Thông tin nhóm
 
-- Tên nhóm: ...
-- Số thành viên: ...
+- Tên nhóm: Nhom11
+- Số thành viên: 6
 - Thành viên, MSSV, khúc frame và vai trò: xem [TEAM.md](../../TEAM.md)
 
 ## 2. Quy trình phối hợp và hiệu chỉnh
