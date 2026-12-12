@@ -18,7 +18,7 @@
 ## 3. Đóng góp cụ thể
 
 - **Hiệu chỉnh (frame 0 và 12):** Gán thử frame 0 và 12, cùng nhóm thảo luận và chốt các quy ước nền tảng vào `QUYET_DINH.md` (xếp xe buýt trắng vào lớp `Truck`, xe VW ngược chiều vào lớp `Van`, quy tắc hướng mũi `yaw` theo chiều di chuyển của nhóm người đi bộ).
-- **Phase 1 (cuboid):** Gán cuboid cho các đối tượng trong khúc `3–6`, lưu bản gốc `nop_bai/p1/goc/2.json` (55 khối) và cập nhật bản sau kiểm chéo `nop_bai/p1/2.json` (61 khối).
+- **Phase 1 (cuboid):** Gán cuboid cho các đối tượng trong khúc `3–6`, lưu bản gốc `nop_bai/p1/goc/2.json` (55 khối trong khúc `3–6`, tổng 66 khối tính cả frame hiệu chỉnh `0`) và cập nhật bản sau kiểm chéo `nop_bai/p1/2.json` (61 khối trong khúc `3–6`, tổng 72 khối).
 - **Kiểm chéo & sửa lỗi:** Rà soát khúc `6–9` của STT 3, phát hiện 9 khối `Pedestrian` ở vỉa hè phải vẫn được giữ sau khi người đã bước khuất mép phải ảnh camera và một số khối lệch hướng > 15° tại frame gối `6` và `9`. Ở khúc của mình, tiếp nhận kiểm chéo `1 → 2` để đổi xe buýt trắng từ `Car` sang `Truck` (`~8,28 m`) và bổ sung đủ 2 `Pedestrian` trên vỉa hè trái khớp với STT 1.
 - **Phase 2 (tracking & `gid`):** Kế thừa chính xác toàn bộ **`16 gid` (`1..16`)** từ STT 1 qua frame gối `3`; đặt cờ **`Outside` (`O`)** tại frame `6` cho `gid = 12` khi người đi bộ sát tường phải bước ra khỏi ảnh sau frame `5`; bật cờ **`Occluded` (`Q`)** cho `gid = 13` ở frame `4` và cho `gid = 15` tại frame gối `6` khi người đi bộ khuất hẳn sau thân cây; chuẩn hóa kích thước Track `gid = 15` (`0,76 × 0,70 × 1,78 m`) khớp với STT 1 và STT 3, đồng thời bổ sung các quyết định số `10–13` vào `QUYET_DINH.md`.
 
