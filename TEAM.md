@@ -16,7 +16,7 @@ Số thứ tự (`STT`) trong bảng này khớp với tên tệp cá nhân `1.j
 |   2 | Trần Trọng Hoàng Vũ | 2A202603261 | 26ai.vutth@vinuni.edu.vn | 3–6 | Giữ guideline |
 |   3 | Nguyễn Phương Nga | 2A202603335 | 26ai.nganp@vinuni.edu.vn | 6–9 | Giữ sổ ID |
 |   4 | Nguyễn Thái Đức | 2A202603293 | (cập nhật) | 9–12 | QC |
-|   5 | Phạm Đức Việt | 2A202603265 | (cập nhật) | 12–17 | Kiểm hướng và kích thước |
+|   5 | Phạm Đức Việt | 2A202603265 | 26ai.vietpd@vinuni.edu.vn | 12–17 | Kiểm hướng và kích thước |
 |   6 | Trần Gia Huy | 2A202603049 | 26ai.huytg2@vinuni.edu.vn | 17–24 | Viết báo cáo |
 
 ## Cá nhân
